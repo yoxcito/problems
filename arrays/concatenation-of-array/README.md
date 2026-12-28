@@ -33,7 +33,7 @@ Every element appears twice at fixed offset `n`, so a single pass or `nums + num
 
 ## Revision
 
-* [✅] Solved independently
-* [✅] Can explain approach
-* [✅] Can implement without hints
+* [x] Solved independently
+* [x] Can explain approach
+* [x] Can implement without hints
 * [ ] Revisited after 1 week
