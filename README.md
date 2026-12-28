@@ -1,6 +1,6 @@
 <h1 align="left">
   Problems
-  <img src="assets/neko.gif" width="55" />
+  <img src=".github/assets/neko.gif" width="55" />
 </h1>
 
 > Clean problem breakdowns, patterns, and code solutions—all living right here in this repo.
