@@ -9,7 +9,8 @@ Heya—all solutions to array problems are here lmao 😭
 
 ## Problems
 
-* [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) — Easy
+* [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) — Easy
+* [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) - Easy
 
 ## Notes
 
